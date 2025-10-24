@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/calculadora-fisica/static/css/main.96a6c7f5.css",
+    "main.js": "/calculadora-fisica/static/js/main.0d7bf64e.js",
+    "index.html": "/calculadora-fisica/index.html",
+    "main.96a6c7f5.css.map": "/calculadora-fisica/static/css/main.96a6c7f5.css.map",
+    "main.0d7bf64e.js.map": "/calculadora-fisica/static/js/main.0d7bf64e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.96a6c7f5.css",
+    "static/js/main.0d7bf64e.js"
+  ]
+}
